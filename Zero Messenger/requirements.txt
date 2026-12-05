@@ -1,0 +1,14 @@
+@'
+fastapi
+uvicorn[standard]
+sqlalchemy
+aiosqlite
+asyncpg
+pydantic
+pydantic-settings
+python-multipart
+pyjwt
+pytest
+pytest-asyncio
+httpx
+'@ | Set-Content -Encoding UTF8 requirements.txt
