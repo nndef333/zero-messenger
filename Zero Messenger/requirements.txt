@@ -1,4 +1,4 @@
-@'
+
 fastapi
 uvicorn[standard]
 sqlalchemy
@@ -11,4 +11,4 @@ pyjwt
 pytest
 pytest-asyncio
 httpx
-'@ | Set-Content -Encoding UTF8 requirements.txt
+
